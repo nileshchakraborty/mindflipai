@@ -16,7 +16,7 @@
     "@react-navigation/bottom-tabs": "^7.22.0",
     "@react-navigation/elements": "^2.6.3",
     "@react-navigation/native": "^7.1.8",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "expo": "~54.0.38",
     "expo-constants": "~18.0.11",
     "expo-font": "~14.0.10",
